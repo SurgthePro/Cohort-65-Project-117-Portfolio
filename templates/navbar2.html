@@ -1,0 +1,25 @@
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark"> <!--Here in this blueprint (base.html) file, we only include the navbar & footer, that will be applied to all child pages.-->
+        <div class="container">
+            <a class="bavbar-brand" href="#">Logo</a>
+            <button class="navbar-toggle" ...>
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div class="collapse navbar-collapse" id="navbarNav">
+        <div id="navbar-title">
+            <h1>Sergio Gonzalez</h1>
+        </div>
+        <ul class="navbar-nav ms-auto">
+            <div>
+                <a href="{% url 'about_me' %}">About Me</a>
+            </div>
+            <div>
+                <a href="{% url 'experience' %}">Experience</a>
+            </div>
+            <div>
+                <a href="{% url 'projects' %}">Projects</a>
+            </div>
+            <div>
+                <a href="{% url 'contact' %}">Contact</a>
+            </div>
+        </ul>
+    </nav>

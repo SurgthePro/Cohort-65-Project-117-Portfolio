@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+
+{% block title %} Contact Page {% endblock %}
+
+{% load static %}
+
+{% block content %}
+<main>
+    <section class="parent-container">
+        <div class="div-container">
+            <h1>Sergio Gonzalez</h1>
+        </div>
+        <div id="email-container">
+            <img class="contact-image" src="{% static 'images/opened-email-envelope_icon-icons.com_70656.webp' %}" alt="email icon">
+             <h3 id="contact-email">email: gonzalezsergio728@yahoo.com</h3>
+        </div>
+        <div>
+         <!--for an email icon placed adjacent to my email address at the left.-->
+        </div>
+        <div class="phone-container">
+            <img class="contact-image" src="{% static 'images/976604-appliances-cell-phone-cellphone-mobile-mobilephone-phone-smartphone_106569.webp' %}" alt="email icon">
+            <h3 id="contact-phone">Cell Phone: (909) 975-1325</h3>   
+        </div>
+         <!--for a phone icon placed adjacent to my phone number at the left-->
+        <section class="">
+            <h1>Contact Me</h1>
+            <form id="" method="POST">
+                {% csrf_token %} <!--In django forms, it's mandatory to protect the form this way.-->
+                {{ form.as_p}}    
+                <div class="">
+                    <button type="submit">Send</button>
+                    <button type="reset">Reset</button>
+                </div>
+            </form>
+        </section>
+        <h3>GET TO KNOW ME:</h3>
+        <div id="icon-container">
+            <img class="contact-image" src="{% static 'images/github_original_wordmark_logo_icon_146506.png' %}" alt="">
+            <img class="contact-image" src="{% static 'images/linkedin_original_wordmark_logo_icon_146436.webp'%}" alt="">
+        </div>
+    </section>
+</main>
+{% endblock content %}

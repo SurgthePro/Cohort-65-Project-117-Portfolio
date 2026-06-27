@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<section class="parent-container">
+    <div class="div-container">
+    <h1>Welcome to my home page!</h1>
+    </div>
+    <div class="div-container">
+    <img src="{% static 'images/FSWD colored-logo.png' %}" alt="my professional logo">
+    </div>
+    <div class="div-container">
+    <p>This website is my professional portfolio in Full-Stack Web Development.  It shares my background experience in my prior field as a professional educator and all the transferable skills I developed in that field.  It also lists my formal education and training, and showcases the projects I have developed in my most recent Full-Stack Web Development training.</p>
+    </div>
+</section>
+    {% endblock content %}

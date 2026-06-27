@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %} Projects {% endblock %}
+{% load static %}
+{% block content %}
+<section class="parent-container">
+    <div>
+        <h1 class="div-container">This is the project page.</h1>
+    </div>
+    <div class="">
+        <!--All Project Cards-->
+        {% for project in projects %}
+        <div class="d-flex flex-column gap-4">
+            <div class="card bg-body-tertiary">
+                <div class="card-body">
+                    <div class="d-flex flex-row align-items-center gap-2">
+
+                        <a href="{{project.repository_link}}" target="_blank">
+                            <div>
+                                <img class="" src="{{project.image.url}}" alt="{{project.name}}" /> <!--Variables in html Jinja2 use double curly braces.-->
+                            </div>
+                            <p>{{project.name}}</p>
+                            <p>{{project.description}}</p>
+                            <p>{{project.year}}</p>
+
+                            <div class="d-flex flex-column gap-2">
+                                {% for skill in project.skills.all %}
+                                <label class="badge bg-dark rounded-pill d-inline-block w-50" style="text-decoration: none;">{{skill.name}}</label>
+                                {% endfor %}
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock content %}

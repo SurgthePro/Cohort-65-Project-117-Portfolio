@@ -1,0 +1,58 @@
+.parent-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img{
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 10px;
+}
+.skills-container{
+    display: flex;
+    flex-direction: row;
+}
+.skills{
+    width: 70%;
+    margin: 50px;
+}
+li{
+    width: 400px !important;
+}
+p{
+    width: 600px;
+}
+p.exp-paragraphs{
+    width: 800px;
+}
+img.college-img{
+   width: 50px;
+    height: auto;  
+}
+#header-navbar.a{
+    padding-right: 0.5rem !important;
+    padding-left: 0.5rem !important;
+}
+#email-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#phone-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#contact-email{
+    display: inline !important;
+}
+#contact-phone{
+    display: inline !important;
+}
+#contact-image{
+    width: 50px !important;
+    height: 50px !important;
+}
+

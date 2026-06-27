@@ -1,0 +1,43 @@
+{% extends "base.html" %} <!--This code line is only used for the child html files of the base.html parent file.-->
+
+{% block title %} About Me {% endblock %}
+
+{% load static %}
+{% block content %} <!--Note: We can only have one block content of the same name in each html file.-->
+
+<section class="parent-container">
+    <div class="div-container">
+        <h1>My Roles as Website Developer</h1>
+    </div>
+    <div class="div-container">
+        <h1>Sergio Gonzalez</h1>
+    </div>
+    <div class="div-container">
+        <img src="{% static 'images/passport-image.jpg' %}" alt="my photo"/> <!--To -->
+    </div>
+    <div class="div-container">
+        <p>I recently completed an accelerated online course: Full-Stack Development Immersion, at San Diego Global Knowledge University.  Before that I had over twenty-five years experience as an educator.  I am at the outset of starting an online business. And I am seeking opportunities to transition from public-school teaching to being a full-time full-stack web developer.</p>
+    </div>
+    <div class="div-container">
+        <h2>Skills/Strengths</h2>
+    </div>
+    <div class="skills-container">
+
+        <div class="skills">
+            <ul>Soft Skills:</ul>
+                <li>Analytical</li>
+                <li>Avid Learner</li>
+                <li>Effective Communicator</li>
+                <li>Problem Solver</li>
+                <li>Emotionally Intelligent</li>
+        </div>
+
+        <div class="skills">
+            <ul>Hard Skills:</ul>
+                <li>HTML & CSS</li>
+                <li>JS & REACT</li>
+                <li>PYTHON & DJANGO</li>
+        </div>
+    </div>
+</section>
+{% endblock %}
