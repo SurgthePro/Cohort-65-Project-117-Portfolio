@@ -1,58 +1,67 @@
-.parent-container{
+.custom-body .parent-container{
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-color:aquamarine;
 }
-img{
+.custom-body img{
+    width: 250px;
+    height: auto;
+    margin: 10px;
+}
+.custom-body #profile-img{
     width: 200px;
     height: auto;
     border-radius: 50%;
     object-fit: cover;
     margin: 10px;
 }
-.skills-container{
+.custom-body .skills-container{
     display: flex;
     flex-direction: row;
 }
-.skills{
+.custom-body .skills{
     width: 70%;
     margin: 50px;
 }
-li{
-    width: 400px !important;
+.custom-body li{
+    width: 400px;
 }
-p{
+.custom-body p{
     width: 600px;
 }
-p.exp-paragraphs{
+.custom-body p.exp-paragraphs{
     width: 800px;
 }
-img.college-img{
+.custom-body .college-img{
    width: 50px;
     height: auto;  
 }
-#header-navbar.a{
-    padding-right: 0.5rem !important;
-    padding-left: 0.5rem !important;
+.custom-body #header-navbar.a{
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
 }
-#email-container{
+.custom-body #email-container{
     display: flex;
     flex-direction: row;
     justify-content: center;
 }
-#phone-container{
+.custom-body #phone-container{
     display: flex;
     flex-direction: row;
     justify-content: center;
 }
-#contact-email{
-    display: inline !important;
+.custom-body #contact-email{
+    display: inline;
 }
-#contact-phone{
-    display: inline !important;
+.custom-body #contact-phone{
+    display: inline;
 }
-#contact-image{
-    width: 50px !important;
-    height: 50px !important;
+.custom-body .contact-img{
+    width: 50px;
+    height: 50px;
+}
+.custom-body a{
+    text-decoration: none;
 }
 

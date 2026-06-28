@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}"> <!-- Note: This code line interfered with Bootstrap, unless in the CSS file, you set the custom-body class as the parent selector.-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" rel="stylesheet">
     
     <link rel="stylesheet" href="{% static 'css/base.css' %}">
@@ -20,20 +20,20 @@
 
 </head>
 <body>
-<!--The following header provides the option of using either one of my navbar files:-->
-    <header class="center">
+<!--The following header provides the option of using either one of my navbar files, which will only use Bootstrap styling:-->
+    <header>
         {% include 'navbar.html' %}
     </header>
 
 
-    
-<main>
+ <!--This main div here will not use Bootstrap, but CSS styling:-->   
+<main class="custom-body">
 {% block content %}
     
 {% endblock content %}
 </main>
     
-    
+    <!--This footer div will use Bootstrap styling only:-->
     <footer class="bg-dark text-light py-4">
         <div class="container text-center d-flex flex-column justify-center align-items-center">
             <p class="">&copy; 2026</p>
